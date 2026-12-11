@@ -1,0 +1,19 @@
+{
+  "name": "backend-project",
+  "version": "1.0.0",
+  "description": "This is A self Practicing Project in which i explore the Backend core Functionalities and also it uses Node Express and MongoDB",
+  "keywords": [
+    "Backend",
+    "JavaScript",
+    "Node",
+    "Express",
+    "MongoDB"
+  ],
+  "license": "ISC",
+  "author": "Saqib Qureshi",
+  "type": "modulejs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
